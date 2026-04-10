@@ -10,9 +10,9 @@
         //struct MyStruct { public int x; }
         //#endregion
         //static void Main(string[] args) { 
-        
 
-           
+
+
 
         #region Part 01 - Q2: Access Modifiers
         // Public: Can be used anywhere (outside the class).
@@ -36,11 +36,63 @@
         // 4. Add the .dll as a "Reference" in your main project.
         #endregion
 
+        #region Part 02
+
+        
+        //public enum TicketType { Standard, VIP, IMAX }
+
+       
+        //public struct Seat
+        //{
+        //    public char Row;
+        //    public int Number;
+        //    public Seat(char r, int n) { Row = r; Number = n; }
+        //}
+
+       
+        //public class Ticket
+        //{
+        //    public string MovieName;
+        //    public TicketType Type;
+        //    public Seat Seat;
+        //    private double Price;
+
+        //    public Ticket(string name) : this(name, TicketType.Standard, new Seat('A', 1), 50) { }
+
+           
+        //    public Ticket(string name, TicketType type, Seat seat, double price)
+        //    {
+        //        MovieName = name;
+        //        Type = type;
+        //        Seat = seat;
+        //        Price = price;
+        //    }
+
+        //    public double CalcTotal(double tax)
+        //    {
+        //        return Price + (Price * tax / 100);
+        //    }
+
+        //    public void ApplyDiscount(ref double discount)
+        //    {
+        //        if (discount > 0 && discount <= Price)
+        //        {
+        //            Price -= discount;
+        //            discount = 0; 
+        //        }
+        //    }
+
+        //    public void PrintTicket()
+        //    {
+        //        Console.WriteLine($"Movie: {MovieName} | Type: {Type} | Seat: {Seat.Row}{Seat.Number} | Price: {Price} LE");
+        //    }
+        }
+        #endregion
 
     }
 
 
-    }
+}
 }
 
 
